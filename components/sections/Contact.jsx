@@ -64,9 +64,14 @@ export function Contact() {
         const body = encodeURIComponent(
           `${values.message}\n\n— ${values.name}\n${values.email}`,
         );
+        const mailto = `mailto:${profile.links.email}?subject=${subject}&body=${body}`;
         setStatus("success");
         setFeedback("SMTP non configuré : votre client mail va s'ouvrir pour finaliser l'envoi.");
-        window.location.href = `mailto:${profile.links.email}?subject=${subject}&body=${body}`;
+        // Ouvrir le client mail APRÈS le re-render React : évite un conflit DOM
+        // (NotFoundError "removeChild") entre la navigation et la mise à jour du formulaire.
+        setTimeout(() => {
+          window.location.assign(mailto);
+        }, 0);
         return;
       }
 
