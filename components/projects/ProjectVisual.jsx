@@ -58,13 +58,13 @@ export function ProjectVisual({ type, accent = "#00E5FF", className = "" }) {
           </g>
         ))}
         <rect x="300" y="18" width="76" height="22" rx="11" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)" />
-        <text x="338" y="33" textAnchor="middle" fill={accent} fontSize="9" fontFamily="monospace">FLEET · OK</text>
+        <text x="338" y="33" textAnchor="middle" fill={accent} fontSize="9" fontFamily="monospace">FLOTTE · OK</text>
       </svg>
     );
   }
 
   if (type === "pipeline") {
-    const blocks = ["DATA", "TRAIN", "TRACK", "DEPLOY"];
+    const blocks = ["DONNÉES", "ENTRAÎNEMENT", "SUIVI", "DÉPLOIEMENT"];
     return (
       <svg viewBox="0 0 400 160" className={common} role="img" aria-label="Visualisation d'un pipeline MLOps">
         {blocks.map((label, index) => {

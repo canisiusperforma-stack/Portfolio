@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "MAMIZARA Henri Canisius — Engineering Intelligence. Deploying the Future.";
+export const alt = "MAMIZARA Henri Canisius — Ingénierie de l'intelligence. Déployer l'avenir.";
 
 export default function OpenGraphImage() {
   return new ImageResponse(
@@ -55,7 +55,7 @@ export default function OpenGraphImage() {
 
         <div style={{ display: "flex", flexDirection: "column", marginTop: 70 }}>
           <div style={{ display: "flex", fontSize: 78, fontWeight: 700, lineHeight: 1.05 }}>
-            Engineering
+            Ingénierie de
           </div>
           <div
             style={{
@@ -66,15 +66,15 @@ export default function OpenGraphImage() {
               color: "#00E5FF",
             }}
           >
-            Intelligence.
+            l&apos;intelligence.
           </div>
           <div style={{ display: "flex", fontSize: 42, marginTop: 18, color: "#94A3B8" }}>
-            Deploying the Future.
+            Déployer l&apos;avenir.
           </div>
         </div>
 
         <div style={{ display: "flex", marginTop: 60, fontSize: 22, color: "#64748B" }}>
-          MLOps Engineer · Machine Learning · AI Developer
+          Ingénieur MLOps · Machine Learning · Développeur IA
         </div>
       </div>
     ),

@@ -27,8 +27,8 @@ export function Contact() {
   const validate = () => {
     const next = {};
     if (!values.name.trim()) next.name = "Votre nom est requis.";
-    if (!values.email.trim()) next.email = "Votre email est requis.";
-    else if (!EMAIL_REGEX.test(values.email)) next.email = "Adresse email invalide.";
+    if (!values.email.trim()) next.email = "Votre e-mail est requis.";
+    else if (!EMAIL_REGEX.test(values.email)) next.email = "Adresse e-mail invalide.";
     if (!values.subject.trim()) next.subject = "Un sujet est requis.";
     if (!values.message.trim()) next.message = "Votre message est requis.";
     else if (values.message.trim().length < 10) next.message = "Message trop court (10 caractères minimum).";
@@ -76,10 +76,10 @@ export function Contact() {
       }
 
       setStatus("error");
-      setFeedback(data.message || "L'envoi a échoué. Réessayez ou contactez-moi par email.");
+      setFeedback(data.message || "L'envoi a échoué. Réessayez ou contactez-moi par e-mail.");
     } catch {
       setStatus("error");
-      setFeedback("L'envoi a échoué. Réessayez ou contactez-moi par email.");
+      setFeedback("L'envoi a échoué. Réessayez ou contactez-moi par e-mail.");
     }
   };
 
@@ -97,8 +97,8 @@ export function Contact() {
     <SectionShell id="contact" grid>
       <SectionHeading
         eyebrow="Contact"
-        title="Let's Build Something Intelligent."
-        description="Have a project, an opportunity or an interesting idea? Let's connect and build something impactful."
+        title="Construisons quelque chose d'intelligent."
+        description="Un projet, une opportunité ou une idée intéressante ? Connectons-nous et construisons quelque chose d'utile."
         align="center"
         className="mx-auto"
       />
@@ -191,7 +191,7 @@ export function Contact() {
               </div>
 
               <div>
-                <label htmlFor="contact-email" className="mb-2 block text-xs text-muted">Adresse email</label>
+                <label htmlFor="contact-email" className="mb-2 block text-xs text-muted">Adresse e-mail</label>
                 <input
                   id="contact-email"
                   type="email"

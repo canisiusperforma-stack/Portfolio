@@ -30,7 +30,7 @@ export function About() {
   return (
     <SectionShell id="about" grid>
       <SectionHeading
-        eyebrow="Who I am"
+        eyebrow="Qui suis-je"
         title={profile.about.heading}
         description={profile.about.body}
       />
@@ -120,7 +120,7 @@ export function About() {
           </div>
           <div className="pointer-events-none absolute inset-0 flex items-end justify-between gap-6 p-6 md:p-8">
             <div>
-              <p className="eyebrow">Neural network</p>
+              <p className="eyebrow">Réseau de neurones</p>
               <p className="mt-2 max-w-md text-sm text-muted">
                 Une représentation abstraite des connexions qui transforment la donnée en décision.
               </p>

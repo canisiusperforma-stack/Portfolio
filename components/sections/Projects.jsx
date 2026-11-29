@@ -19,8 +19,8 @@ export function Projects({ limit }) {
   return (
     <SectionShell id="projects" grid>
       <SectionHeading
-        eyebrow="Selected work"
-        title="Projects that Ship Intelligence"
+        eyebrow="Travaux sélectionnés"
+        title="Projets qui mettent l'intelligence en production"
         description="Plateformes d'analyse, systèmes intelligents et pipelines industrialisés. Chaque projet précise son statut réel : en cours, planifié ou réalisé."
       />
 

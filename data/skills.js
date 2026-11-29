@@ -23,7 +23,7 @@ export const SKILL_STATUS = {
 export const skillCategories = [
   {
     id: "programming",
-    name: "Programming",
+    name: "Programmation",
     label: "Langages de programmation",
     icon: "Code2",
     color: "#3B82F6",
@@ -38,7 +38,7 @@ export const skillCategories = [
   },
   {
     id: "machine-learning",
-    name: "Machine Learning & AI",
+    name: "Machine Learning & IA",
     label: "Machine Learning & IA",
     icon: "BrainCircuit",
     color: "#00E5FF",
@@ -84,8 +84,8 @@ export const skillCategories = [
   },
   {
     id: "cloud",
-    name: "Cloud & Monitoring",
-    label: "Cloud & Monitoring",
+    name: "Cloud & Supervision",
+    label: "Cloud & Supervision",
     icon: "CloudCog",
     color: "#22D3EE",
     description: "Plateformes cloud et observabilité des systèmes.",

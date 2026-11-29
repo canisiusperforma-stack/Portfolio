@@ -83,8 +83,8 @@ export function MLOpsPipeline() {
   return (
     <SectionShell id="pipeline" grid>
       <SectionHeading
-        eyebrow="MLOps Pipeline"
-        title="From Raw Data to Production Intelligence"
+        eyebrow="Pipeline MLOps"
+        title="De la donnée brute à l'intelligence en production"
         description="Neuf étapes, un flux continu. Cliquez sur une étape pour comprendre son rôle, ou lancez la simulation pour visualiser le cycle de vie complet d'un modèle."
       />
 

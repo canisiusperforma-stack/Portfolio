@@ -11,8 +11,8 @@ export const certificationCategories = [
   "Deep Learning",
   "MLOps",
   "DevOps",
-  "Cloud Computing",
-  "Data Engineering",
+  "Cloud",
+  "Ingénierie des données",
 ];
 
 export const certifications = {

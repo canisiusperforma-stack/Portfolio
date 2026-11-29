@@ -20,7 +20,7 @@ export function Footer() {
   const socials = [
     { label: "GitHub", href: profile.links.github },
     { label: "LinkedIn", href: profile.links.linkedin },
-    { label: "Email", href: profile.links.email ? `mailto:${profile.links.email}` : "" },
+    { label: "E-mail", href: profile.links.email ? `mailto:${profile.links.email}` : "" },
   ].filter((item) => item.href);
 
   return (
@@ -57,7 +57,7 @@ export function Footer() {
               </span>
             </a>
             <p className="mt-4 max-w-xs text-sm text-muted">
-              Engineering Intelligence. Deploying the Future.
+              Ingénierie de l&apos;intelligence. Déployer l&apos;avenir.
             </p>
           </div>
 
@@ -100,7 +100,7 @@ export function Footer() {
               <p className="text-sm text-muted">{profile.location}</p>
               <p className="mt-2 flex items-center gap-1.5 font-mono text-[10px] text-muted/60">
                 <Code2 className="h-3 w-3" aria-hidden="true" />
-                MLOps · ML · AI
+                MLOps · ML · IA
               </p>
             </div>
           </div>

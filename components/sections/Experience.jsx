@@ -11,8 +11,8 @@ export function Experience() {
   return (
     <SectionShell id="experience" grid>
       <SectionHeading
-        eyebrow="Journey"
-        title="Professional Journey"
+        eyebrow="Parcours"
+        title="Parcours professionnel"
         description="Formation, projets, stages et contributions techniques — chaque entrée est renseignée à partir de données vérifiées."
       />
 

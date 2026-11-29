@@ -17,12 +17,12 @@ export const projects = [
   {
     slug: "intelligent-rfm-analytics-platform",
     index: "01",
-    name: "Intelligent RFM Analytics Platform",
+    name: "Plateforme intelligente d'analyse RFM",
     academicTitle:
       "Conception et développement d'une plateforme intelligente d'analyse, de prévision et d'aide à la décision appliquée au remboursement des frais médicaux au sein du Service Régional du Budget Vatovavy",
     organization: "Service Régional du Budget Vatovavy",
     tagline: "Analyse, prévision et aide à la décision appliquées aux frais médicaux",
-    category: "Data Intelligence",
+    category: "Intelligence des données",
     status: "in-progress",
     accent: "#00E5FF",
     visual: "analytics",
@@ -70,9 +70,9 @@ export const projects = [
   {
     slug: "intelligent-vehicle-rental-platform",
     index: "02",
-    name: "Intelligent Vehicle Rental Management Platform",
+    name: "Plateforme intelligente de gestion de location de véhicules",
     tagline: "Réservation et gestion intelligente de parc automobile",
-    category: "Smart Systems",
+    category: "Systèmes intelligents",
     status: "in-progress",
     accent: "#3B82F6",
     visual: "fleet",
@@ -104,7 +104,7 @@ export const projects = [
   {
     slug: "end-to-end-mlops-pipeline",
     index: "03",
-    name: "End-to-End MLOps Pipeline",
+    name: "Pipeline MLOps de bout en bout",
     tagline: "Un cycle de vie ML industrialisé",
     category: "MLOps",
     status: "planned",
@@ -150,9 +150,9 @@ export const projects = [
   {
     slug: "ai-prediction-api",
     index: "04",
-    name: "AI Prediction API",
+    name: "API de prédiction IA",
     tagline: "Servir des prédictions ML via une API REST",
-    category: "ML Serving",
+    category: "Déploiement ML",
     status: "planned",
     accent: "#22D3EE",
     visual: "api",
@@ -187,7 +187,7 @@ export const projects = [
 export const pipelineSteps = [
   {
     id: "data-collection",
-    name: "Data Collection",
+    name: "Collecte des données",
     label: "Collecte des données",
     icon: "Database",
     tools: ["Python", "Pandas"],
@@ -198,7 +198,7 @@ export const pipelineSteps = [
   },
   {
     id: "data-validation",
-    name: "Data Validation",
+    name: "Validation des données",
     label: "Validation des données",
     icon: "ShieldCheck",
     tools: ["Pandas", "NumPy"],
@@ -209,7 +209,7 @@ export const pipelineSteps = [
   },
   {
     id: "data-preprocessing",
-    name: "Data Preprocessing",
+    name: "Préparation des données",
     label: "Préparation des données",
     icon: "SlidersHorizontal",
     tools: ["Pandas", "Scikit-learn"],
@@ -220,7 +220,7 @@ export const pipelineSteps = [
   },
   {
     id: "model-training",
-    name: "Model Training",
+    name: "Entraînement",
     label: "Entraînement",
     icon: "Cpu",
     tools: ["Scikit-learn", "PyTorch", "TensorFlow"],
@@ -231,7 +231,7 @@ export const pipelineSteps = [
   },
   {
     id: "experiment-tracking",
-    name: "Experiment Tracking",
+    name: "Suivi des expériences",
     label: "Suivi des expériences",
     icon: "FlaskConical",
     tools: ["MLflow", "DVC"],
@@ -242,7 +242,7 @@ export const pipelineSteps = [
   },
   {
     id: "model-evaluation",
-    name: "Model Evaluation",
+    name: "Évaluation",
     label: "Évaluation",
     icon: "ChartNoAxesCombined",
     tools: ["Scikit-learn", "Evidently AI"],
@@ -253,7 +253,7 @@ export const pipelineSteps = [
   },
   {
     id: "model-registry",
-    name: "Model Registry",
+    name: "Registre des modèles",
     label: "Registre des modèles",
     icon: "Boxes",
     tools: ["MLflow", "DVC"],
@@ -264,18 +264,18 @@ export const pipelineSteps = [
   },
   {
     id: "model-deployment",
-    name: "Model Deployment",
+    name: "Déploiement",
     label: "Déploiement",
     icon: "Rocket",
     tools: ["Docker", "Kubernetes", "FastAPI", "GitHub Actions"],
-    objective: "Exposer le modèle comme un service fiable et scalable.",
+    objective: "Exposer le modèle comme un service fiable et évolutif.",
     how: "Conteneurisation, CI/CD et déploiement d'une API d'inférence.",
     example: "Service FastAPI conteneurisé, déployé via GitHub Actions.",
     outcome: "Un endpoint de prédiction disponible et reproductible.",
   },
   {
     id: "model-monitoring",
-    name: "Model Monitoring",
+    name: "Monitoring du modèle",
     label: "Monitoring",
     icon: "Activity",
     tools: ["Prometheus", "Grafana", "Evidently AI"],

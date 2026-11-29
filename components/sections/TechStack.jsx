@@ -44,8 +44,8 @@ export function TechStack() {
   return (
     <SectionShell id="skills" grid>
       <SectionHeading
-        eyebrow="Tech stack"
-        title="My Technological Universe"
+        eyebrow="Technologies"
+        title="Mon univers technologique"
         description="Chaque catégorie est une planète. Sélectionnez-la pour explorer les technologies qui la composent et leur statut, entièrement configurable."
       />
 

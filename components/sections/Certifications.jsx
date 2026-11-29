@@ -36,8 +36,8 @@ export function Certifications() {
   return (
     <SectionShell id="certifications" grid>
       <SectionHeading
-        eyebrow="Learning"
-        title="Certifications & Continuous Learning"
+        eyebrow="Apprentissage"
+        title="Certifications & formation continue"
         description="Les certifications réellement obtenues sont présentées séparément de celles en préparation. Aucune certification n'est affirmée sans preuve."
       />
 

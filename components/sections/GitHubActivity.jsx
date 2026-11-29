@@ -52,8 +52,8 @@ export function GitHubActivity() {
   return (
     <SectionShell id="github" grid>
       <SectionHeading
-        eyebrow="GitHub activity"
-        title="Open Source Footprint"
+        eyebrow="Activité GitHub"
+        title="Empreinte open source"
         description="Dépôts, langages et activité récente. Les données sont récupérées depuis l'API GitHub uniquement lorsqu'un identifiant est configuré."
       />
 

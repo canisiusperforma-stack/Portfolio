@@ -110,8 +110,8 @@ export function LiveLab() {
   return (
     <SectionShell id="lab" grid>
       <SectionHeading
-        eyebrow="Live lab"
-        title="Interactive AI Playground"
+        eyebrow="Laboratoire live"
+        title="Terrain d'expérimentation IA interactif"
         description="Manipulez des concepts de Machine Learning directement dans le navigateur. Ces démonstrations sont des simulations pédagogiques, jamais des résultats de production."
       />
 
@@ -169,7 +169,7 @@ export function LiveLab() {
                     display={learningRate.toFixed(2)}
                   />
                   <div className="rounded-xl border border-white/[0.06] bg-white/[0.03] p-4">
-                    <p className="font-mono text-[10px] tracking-widest text-muted/70 uppercase">Loss finale</p>
+                    <p className="font-mono text-[10px] tracking-widest text-muted/70 uppercase">Perte finale</p>
                     <p className="mt-1 font-display text-2xl font-semibold text-gradient-accent">
                       {loss[loss.length - 1].toFixed(3)}
                     </p>
@@ -208,7 +208,7 @@ export function LiveLab() {
                 <div className="space-y-6">
                   <div>
                     <p className="eyebrow">Comparaison de modèles</p>
-                    <h3 className="mt-2 font-display text-xl font-semibold text-ink">Accuracy simulée</h3>
+                    <h3 className="mt-2 font-display text-xl font-semibold text-ink">Exactitude simulée</h3>
                     <p className="mt-2 text-sm text-muted">
                       La complexité croissante améliore puis dégrade certains modèles.
                     </p>

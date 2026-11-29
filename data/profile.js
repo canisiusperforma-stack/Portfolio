@@ -12,14 +12,14 @@ export const profile = {
   initials: "HCM",
 
   roles: [
-    "MLOps Engineer",
-    "Machine Learning Engineer",
-    "AI Developer",
+    "Ingénieur MLOps",
+    "Ingénieur en Machine Learning",
+    "Développeur IA",
   ],
 
-  title: "Engineering Intelligence. Deploying the Future.",
+  title: "Ingénierie de l'intelligence. Déployer l'avenir.",
   subtitle:
-    "I build, automate and deploy intelligent systems, transforming machine learning models into reliable, scalable and production-ready solutions.",
+    "Je conçois, automatise et déploie des systèmes intelligents, en transformant des modèles de Machine Learning en solutions fiables, évolutives et prêtes pour la production.",
 
   /** Localisation déclarée dans le prompt initial. */
   location: "Antananarivo, Madagascar",
@@ -38,7 +38,7 @@ export const profile = {
   },
 
   about: {
-    heading: "Behind the Intelligence",
+    heading: "Au cœur de l'intelligence",
     body: "Je suis un développeur passionné par l'intelligence artificielle, le Machine Learning et l'ingénierie logicielle. Mon objectif est de concevoir des solutions intelligentes capables de transformer les données en décisions et les modèles expérimentaux en applications fiables et exploitables.",
     objectives: [
       "Concevoir des systèmes ML fiables et maintenables en production",

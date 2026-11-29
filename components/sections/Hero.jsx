@@ -101,10 +101,10 @@ export function Hero() {
 
           <h1 className="font-display text-[clamp(2.5rem,6.4vw,5rem)] font-semibold leading-[1.04] tracking-tight text-ink">
             <span className="hero-line block">
-              Engineering <span className="text-gradient">Intelligence.</span>
+              Ingénierie de <span className="text-gradient">l&apos;intelligence.</span>
             </span>
             <span className="hero-line block text-gradient-accent">
-              Deploying the Future.
+              Déployer l&apos;avenir.
             </span>
           </h1>
 
@@ -153,7 +153,7 @@ export function Hero() {
       {/* Indicateur de défilement */}
       <div className="hero-scroll absolute bottom-6 left-1/2 z-10 hidden -translate-x-1/2 flex-col items-center gap-2 md:flex">
         <span className="font-mono text-[9px] tracking-[0.35em] text-muted uppercase">
-          Scroll
+          Défiler
         </span>
         <span className="h-10 w-px bg-gradient-to-b from-cyan-glow to-transparent" aria-hidden="true" />
       </div>

@@ -29,7 +29,7 @@ function validate(body) {
   const message = typeof body.message === "string" ? body.message.trim() : "";
 
   if (!name || name.length > 90) errors.name = "Nom invalide.";
-  if (!EMAIL_REGEX.test(email) || email.length > 150) errors.email = "Email invalide.";
+  if (!EMAIL_REGEX.test(email) || email.length > 150) errors.email = "E-mail invalide.";
   if (!subject || subject.length > 150) errors.subject = "Sujet invalide.";
   if (message.length < 10 || message.length > 5000) errors.message = "Message invalide.";
 

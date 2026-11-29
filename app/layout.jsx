@@ -25,11 +25,11 @@ const siteUrl = resolveSiteUrl();
 export const metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "MAMIZARA Henri Canisius — MLOps Engineer",
+    default: "MAMIZARA Henri Canisius — Ingénieur MLOps",
     template: "%s | MAMIZARA Henri Canisius",
   },
   description:
-    "Engineering Intelligence. Deploying the Future. Portfolio d'un ingénieur MLOps spécialisé en Machine Learning, IA et systèmes intelligents déployés en production.",
+    "Ingénierie de l'intelligence. Déployer l'avenir. Portfolio d'un ingénieur MLOps spécialisé en Machine Learning, IA et systèmes intelligents déployés en production.",
   keywords: [
     "MLOps",
     "Machine Learning",
@@ -50,14 +50,14 @@ export const metadata = {
     locale: "fr_FR",
     url: siteUrl,
     siteName: "MAMIZARA Henri Canisius — Portfolio",
-    title: "MAMIZARA Henri Canisius — Engineering Intelligence. Deploying the Future.",
+    title: "MAMIZARA Henri Canisius — Ingénierie de l'intelligence. Déployer l'avenir.",
     description:
-      "Je transforme des modèles expérimentaux en systèmes intelligents fiables, scalables et prêts pour la production.",
+      "Je transforme des modèles expérimentaux en systèmes intelligents fiables, évolutifs et prêts pour la production.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "MAMIZARA Henri Canisius — MLOps Engineer",
-    description: "Engineering Intelligence. Deploying the Future.",
+    title: "MAMIZARA Henri Canisius — Ingénieur MLOps",
+    description: "Ingénierie de l'intelligence. Déployer l'avenir.",
   },
   robots: {
     index: true,
