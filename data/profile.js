@@ -30,7 +30,7 @@ export const profile = {
   phone: "+261 34 43 187 03",
 
   /** Portrait extrait du CV (page I du mémoire). */
-  portrait: "/images/portrait.jpg",
+  portrait: "/images/portrait.JPG",
 
   languages: {
     primary: "Français",

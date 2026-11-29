@@ -63,7 +63,7 @@ SMTP_TIMEOUT=10000
 Vérification rapide : `GET /api/contact` renvoie `{ "smtpConfigured": true|false }`.
 
 Données renseignées depuis le CV du mémoire de fin d'études (pages I–II) :
-photo (`public/images/portrait.jpg`, extraite de la page II), email
+photo (`public/images/portrait.JPG`, extraite de la page II), email
 (`canisius.performa@gmail.com`), téléphone, adresse, formation
 (Bac → Licence professionnelle → Master professionnel ENI Fianarantsoa) et
 trois stages (SRB Vatovavy, Assemblée Nationale, Commune urbaine de Fianarantsoa).
