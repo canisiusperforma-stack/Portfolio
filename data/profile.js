@@ -66,9 +66,9 @@ export const profile = {
    */
   links: {
     email: "canisius.performa@gmail.com",
-    github: "",
+    github: "https://github.com/canisiusperforma-stack",
     linkedin: "",
-    cv: "",
+    cv: "/pdf/CV%20Canisius%20M2.pdf",
   },
 
   /** Métadonnées SEO */

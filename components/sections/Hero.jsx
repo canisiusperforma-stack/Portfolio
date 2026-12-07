@@ -121,11 +121,11 @@ export function Hero() {
             </GlowButton>
             <GlowButton
               href={hasCv ? profile.links.cv : "#contact"}
-              external={hasCv}
+              download={hasCv}
               variant="secondary"
               icon={<Download className="h-4 w-4" aria-hidden="true" />}
             >
-              {hasCv ? "Télécharger mon CV" : "Demander mon CV"}
+              Demander mon CV
             </GlowButton>
           </div>
 

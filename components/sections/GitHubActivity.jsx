@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Code2, GitBranch, Star } from "lucide-react";
 import Link from "next/link";
-import { projects } from "@/data/projects";
+import { githubRepositories, projects } from "@/data/projects";
 import { SectionShell } from "@/components/ui/SectionShell";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/animations/Reveal";
@@ -153,6 +153,27 @@ export function GitHubActivity() {
       {status === "loading" && (
         <p className="mt-6 text-xs text-muted/60">Chargement des dépôts GitHub…</p>
       )}
+
+      {/* Dépôts GitHub associés aux réalisations */}
+      <div className="mt-10">
+        <h3 className="font-display text-base font-semibold text-ink">Dépôts de mes réalisations</h3>
+        <ul className="mt-4 flex flex-wrap gap-2">
+          {githubRepositories.map((repo) => (
+            <li key={repo.url}>
+              <a
+                href={repo.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full glass px-4 py-2 text-xs text-ink transition-colors hover:border-cyan-glow/40"
+              >
+                <GitBranch className="h-3.5 w-3.5 text-cyan-glow" aria-hidden="true" />
+                {repo.name}
+                <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
     </SectionShell>
   );
 }

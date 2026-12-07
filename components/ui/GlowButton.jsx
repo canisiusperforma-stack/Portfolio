@@ -26,6 +26,7 @@ export function GlowButton({
   icon: Icon,
   iconPosition = "right",
   external = false,
+  download = false,
   className,
   ariaLabel,
   type = "button",
@@ -82,7 +83,8 @@ export function GlowButton({
   );
 
   if (href) {
-    const internal = href.startsWith("/") || href.startsWith("#");
+    // `download` exige une vraie ancre : Next.js Link intercepterait le clic.
+    const internal = !download && (href.startsWith("/") || href.startsWith("#"));
 
     return (
       <motion.span
@@ -101,7 +103,8 @@ export function GlowButton({
             href={href}
             className={classes}
             aria-label={ariaLabel}
-            {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+            {...(download ? { download: true } : {})}
+            {...(external && !download ? { target: "_blank", rel: "noopener noreferrer" } : {})}
           >
             {content}
           </a>

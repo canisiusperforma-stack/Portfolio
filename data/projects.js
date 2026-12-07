@@ -64,7 +64,7 @@ export const projects = [
       "Rapports et exports PDF / Excel",
     ],
     results: [],
-    links: { github: "", demo: "" },
+    links: { github: "https://github.com/canisiusperforma-stack/Analyse-RFM.git", demo: "" },
     note: "Stage de Master (juin – octobre 2026). Déploiement en environnement sécurisé du SRB Vatovavy envisagé comme perspective.",
   },
   {
@@ -99,7 +99,7 @@ export const projects = [
       "Recommandations intelligentes",
     ],
     results: [],
-    links: { github: "", demo: "" },
+    links: { github: "https://github.com/canisiusperforma-stack/parc-auto.git", demo: "" },
   },
   {
     slug: "end-to-end-mlops-pipeline",
@@ -144,7 +144,7 @@ export const projects = [
       "Monitoring du modèle",
     ],
     results: [],
-    links: { github: "", demo: "" },
+    links: { github: "https://github.com/canisiusperforma-stack/pipeline-MLOps.git", demo: "" },
     note: "Projet à réaliser ou à compléter selon son avancement réel.",
   },
   {
@@ -181,6 +181,65 @@ export const projects = [
     results: [],
     links: { github: "", demo: "" },
   },
+  {
+    slug: "ai-recruitment-platform",
+    index: "05",
+    name: "Plateforme IA de recrutement",
+    tagline: "Recrutement intelligent, matching explicable et collaboration temps réel",
+    category: "Systèmes intelligents",
+    status: "in-progress",
+    accent: "#14B8A6",
+    visual: "api",
+    description:
+      "Plateforme full-stack de recrutement intelligent qui centralise les offres, les candidatures et les documents, avec matching CV explicable, assistant IA RAG et communication temps réel.",
+    problem:
+      "Le suivi des candidatures, l'analyse des profils et la coordination entre candidats et recruteurs sont souvent dispersés entre plusieurs outils, avec peu de traçabilité et d'aide à la décision.",
+    solution:
+      "Proposer une plateforme unifiée avec gestion des rôles (candidat, RH, admin), workflow de candidatures, extraction de CV, matching IA explicable validé par un humain, assistant RAG et messagerie/appels en temps réel.",
+    architecture: [
+      { layer: "Interface", detail: "Next.js + TypeScript + Tailwind — parcours candidat/RH/admin, tableaux de bord et chat" },
+      { layer: "API", detail: "FastAPI (Python) — logique métier, authentification JWT et contrôle d'accès par rôles" },
+      { layer: "Données", detail: "MongoDB, Redis et MinIO — persistance, cache/rate limit et stockage privé des documents" },
+      { layer: "IA", detail: "Extraction CV, matching explicable et assistant RAG (ChromaDB/fallback) avec outils MCP" },
+      { layer: "Temps réel", detail: "Socket.IO + WebRTC — messagerie, présence, notifications et appels audio/vidéo" },
+    ],
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "FastAPI",
+      "Python",
+      "MongoDB",
+      "Redis",
+      "MinIO",
+      "Socket.IO",
+      "WebRTC",
+      "ChromaDB",
+      "Docker",
+    ],
+    features: [
+      "Gestion des offres et workflow de publication",
+      "Dépôt de candidatures avec CV et documents privés sécurisés",
+      "Extraction de CV (PDF/DOCX/OCR) et matching IA explicable",
+      "Assistant IA RAG avec confirmation des actions sensibles",
+      "Messagerie temps réel et appels audio/vidéo",
+      "Tableaux de bord par rôle (candidat, RH, admin)",
+      "Authentification JWT, RBAC et contrôles de sécurité",
+    ],
+    results: [],
+    links: { github: "https://github.com/canisiusperforma-stack/AI-recrutment.git", demo: "" },
+  },
+];
+
+/**
+ * Dépôts GitHub publics associés aux réalisations (URLs confirmées).
+ * Affichés dans la section « Activité GitHub ».
+ */
+export const githubRepositories = [
+  { name: "Analyse-RFM", url: "https://github.com/canisiusperforma-stack/Analyse-RFM.git" },
+  { name: "pipeline-MLOps", url: "https://github.com/canisiusperforma-stack/pipeline-MLOps.git" },
+  { name: "E-commerce", url: "https://github.com/canisiusperforma-stack/E-commerce.git" },
+  { name: "parc-auto", url: "https://github.com/canisiusperforma-stack/parc-auto.git" },
+  { name: "AI-recrutment", url: "https://github.com/canisiusperforma-stack/AI-recrutment.git" },
 ];
 
 /** Étapes du pipeline MLOps — utilisées par la section interactive. */
