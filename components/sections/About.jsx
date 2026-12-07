@@ -5,6 +5,8 @@ import { CheckCircle2, GraduationCap, Sparkles, Target } from "lucide-react";
 import { useReducedMotion } from "framer-motion";
 import { profile } from "@/data/profile";
 import { experiences } from "@/data/experiences";
+import { projects } from "@/data/projects";
+import { skillCategories } from "@/data/skills";
 import { SectionShell } from "@/components/ui/SectionShell";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Portrait } from "@/components/ui/Portrait";
@@ -26,6 +28,13 @@ export function About() {
   const academic = experiences.filter(
     (item) => item.visible && item.type === "education",
   );
+
+  const stats = [
+    { value: `${projects.length}`, label: "Projets présentés" },
+    { value: `${skillCategories.reduce((acc, c) => acc + (c.technologies?.length || 0), 0)}+`, label: "Technologies maîtrisées" },
+    { value: `${skillCategories.length}`, label: "Domaines d'expertise" },
+    { value: "FR / EN", label: "Langues de travail" },
+  ];
 
   return (
     <SectionShell id="about" grid>
@@ -112,7 +121,18 @@ export function About() {
       </div>
 
       {/* Réseau neuronal subtil */}
-      <Reveal className="mt-16" delay={0.1}>
+      <Reveal className="mt-16" delay={0.05}>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {stats.map((stat) => (
+            <div key={stat.label} className="glass rounded-2xl p-5 text-center">
+              <p className="font-display text-2xl font-semibold text-gradient-accent">{stat.value}</p>
+              <p className="mt-1 text-xs text-muted">{stat.label}</p>
+            </div>
+          ))}
+        </div>
+      </Reveal>
+
+      <Reveal className="mt-8" delay={0.1}>
         <div className="glass relative h-64 overflow-hidden rounded-[var(--radius-card)] md:h-80">
           <div className="pointer-events-none absolute inset-0 grid-bg opacity-50" aria-hidden="true" />
           <div className="absolute inset-0">

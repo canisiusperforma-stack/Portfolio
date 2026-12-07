@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import dynamic from "next/dynamic";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import gsap from "gsap";
-import { ArrowDown, Download, MapPin } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Download, MapPin } from "lucide-react";
 import { profile } from "@/data/profile";
 import { GlowButton } from "@/components/ui/GlowButton";
 import { LightOrb } from "@/components/3d/LightOrb";
@@ -99,6 +99,10 @@ export function Hero() {
             </span>
           </div>
 
+          <p className="hero-line mb-3 font-display text-lg font-medium tracking-tight text-ink/90 md:text-2xl">
+            {profile.name}
+          </p>
+
           <h1 className="font-display text-[clamp(2.5rem,6.4vw,5rem)] font-semibold leading-[1.04] tracking-tight text-ink">
             <span className="hero-line block">
               Ingénierie de <span className="text-gradient">l&apos;intelligence.</span>
@@ -125,8 +129,18 @@ export function Hero() {
               variant="secondary"
               icon={<Download className="h-4 w-4" aria-hidden="true" />}
             >
-              Demander mon CV
+              {hasCv ? "Télécharger mon CV" : "Demander mon CV"}
             </GlowButton>
+            {profile.links.github && (
+              <GlowButton
+                href={profile.links.github}
+                external
+                variant="secondary"
+                icon={<ArrowUpRight className="h-4 w-4" aria-hidden="true" />}
+              >
+                Voir GitHub
+              </GlowButton>
+            )}
           </div>
 
           <div className="hero-status mt-10 inline-flex flex-wrap items-center gap-x-4 gap-y-2 rounded-full glass px-4 py-2.5">

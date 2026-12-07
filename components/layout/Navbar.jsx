@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowUpRight, Menu, X } from "lucide-react";
+import { ArrowUpRight, GitBranch, Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { NAV_ITEMS } from "@/lib/constants";
 import { useActiveSection } from "@/hooks/useActiveSection";
@@ -108,6 +108,17 @@ export function Navbar() {
 
           {/* Actions */}
           <div className="flex items-center gap-2">
+            {profile.links.github && (
+              <a
+                href={profile.links.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                className="hidden h-10 w-10 place-items-center rounded-xl border border-white/10 bg-white/[0.04] text-muted transition-colors hover:border-cyan-glow/40 hover:text-ink sm:grid"
+              >
+                <GitBranch className="h-4 w-4" />
+              </a>
+            )}
             {profile.availability.open && (
               <span className="hidden items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/[0.06] px-3 py-1.5 xl:inline-flex">
                 <span className="relative flex h-1.5 w-1.5">

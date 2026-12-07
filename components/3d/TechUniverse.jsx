@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
-import { Html } from "@react-three/drei";
+import { Text } from "@react-three/drei";
 import * as THREE from "three";
 
 function Planet({ category, index, total, selected, onSelect, reduced }) {
@@ -70,20 +70,17 @@ function Planet({ category, index, total, selected, onSelect, reduced }) {
         />
       </mesh>
 
-      <Html
-        center
-        distanceFactor={9}
-        zIndexRange={[2, 0]}
-        style={{ pointerEvents: "none" }}
+      <Text
+        position={[0, -0.45, 0]}
+        fontSize={0.18}
+        color={selected ? "#F8FAFC" : category.color}
+        anchorX="center"
+        anchorY="middle"
+        outlineWidth={0.014}
+        outlineColor="#05070D"
       >
-        <span
-          className={`whitespace-nowrap rounded-full border px-2 py-0.5 font-mono text-[9px] tracking-wide backdrop-blur-sm ${
-            selected ? "border-white/25 bg-void/90 text-ink" : "border-white/10 bg-void/70 text-muted"
-          }`}
-        >
-          {category.name}
-        </span>
-      </Html>
+        {category.name}
+      </Text>
     </group>
   );
 }
