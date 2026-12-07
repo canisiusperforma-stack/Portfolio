@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import { useFrame } from "@react-three/fiber";
-import { Float, Html } from "@react-three/drei";
+import { Float, Text } from "@react-three/drei";
 import * as THREE from "three";
 import { ORBIT_NODES, nodePosition } from "./nodes";
 
@@ -43,31 +43,29 @@ function OrbitNode({ node, index, reduced }) {
         />
       </mesh>
 
-      <Html
-        center
-        distanceFactor={8.5}
-        zIndexRange={[2, 0]}
-        style={{ pointerEvents: "none" }}
+      <Text
+        position={[0, -0.38, 0]}
+        fontSize={0.16}
+        color={node.color}
+        anchorX="center"
+        anchorY="middle"
+        outlineWidth={0.012}
+        outlineColor="#05070D"
       >
-        <span
-          className="whitespace-nowrap rounded-full border border-white/10 bg-void/80 px-2.5 py-1 font-mono text-[9px] tracking-widest uppercase backdrop-blur-sm"
-          style={{ color: node.color }}
-        >
-          {node.label}
-        </span>
-      </Html>
+        {node.label}
+      </Text>
     </>
   );
 
   return (
     <group ref={group}>
-      {reduced ? (
-        visual
-      ) : (
-        <Float speed={1.2 + index * 0.15} rotationIntensity={0.5} floatIntensity={0.45}>
-          {visual}
-        </Float>
-      )}
+      <Float
+        speed={reduced ? 0 : 1.2 + index * 0.15}
+        rotationIntensity={reduced ? 0 : 0.5}
+        floatIntensity={reduced ? 0 : 0.45}
+      >
+        {visual}
+      </Float>
     </group>
   );
 }

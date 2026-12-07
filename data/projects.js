@@ -26,6 +26,7 @@ export const projects = [
     status: "in-progress",
     accent: "#00E5FF",
     visual: "analytics",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
     description:
       "Projet de stage de Master réalisé au sein du Service Régional du Budget Vatovavy : une plateforme intelligente d'analyse, de prévision et d'aide à la décision appliquée au remboursement des frais médicaux (RFM).",
     problem:
@@ -76,6 +77,7 @@ export const projects = [
     status: "in-progress",
     accent: "#3B82F6",
     visual: "fleet",
+    image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
     description:
       "Système intelligent de réservation et de gestion de parc automobile, de la disponibilité des véhicules aux recommandations personnalisées.",
     problem:
@@ -110,6 +112,7 @@ export const projects = [
     status: "planned",
     accent: "#8B5CF6",
     visual: "pipeline",
+    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
     description:
       "Présentation technique d'un pipeline de Machine Learning industrialisé : préparation des données, entraînement, suivi, versionnement, conteneurisation, CI/CD, déploiement et monitoring.",
     problem:
@@ -156,6 +159,7 @@ export const projects = [
     status: "planned",
     accent: "#22D3EE",
     visual: "api",
+    image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1200&q=80",
     description:
       "API intelligente permettant de servir des prédictions Machine Learning avec validation des entrées, documentation Swagger, dockerisation et tests automatisés.",
     problem:
@@ -190,6 +194,7 @@ export const projects = [
     status: "in-progress",
     accent: "#14B8A6",
     visual: "api",
+    image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=80",
     description:
       "Plateforme full-stack de recrutement intelligent qui centralise les offres, les candidatures et les documents, avec matching CV explicable, assistant IA RAG et communication temps réel.",
     problem:

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import {
   ArrowLeft,
@@ -89,13 +90,43 @@ export default async function ProjectDetailPage({ params }) {
             )}
           </header>
 
-          {/* Visualisation technique */}
+          {/* Visuel du projet */}
           <Reveal className="mt-12">
-            <div className="glass relative h-64 overflow-hidden rounded-[var(--radius-card)] p-6 md:h-80 md:p-10">
-              <div className="pointer-events-none absolute inset-0 grid-bg opacity-50" aria-hidden="true" />
-              <div className="relative z-10 h-full w-full">
-                <ProjectVisual type={project.visual} accent={project.accent} />
-              </div>
+            <div className="glass relative h-64 overflow-hidden rounded-[var(--radius-card)] md:h-[26rem]">
+              {project.image ? (
+                <>
+                  <Image
+                    src={project.image}
+                    alt={`Illustration du projet ${project.name}`}
+                    fill
+                    priority
+                    className="object-cover"
+                    sizes="(max-width: 1024px) 100vw, 1200px"
+                  />
+                  <div
+                    className="pointer-events-none absolute inset-0"
+                    style={{
+                      background: `linear-gradient(to top, rgba(5,7,13,0.92) 0%, rgba(5,7,13,0.35) 40%, rgba(5,7,13,0.15) 100%), linear-gradient(135deg, ${project.accent}30 0%, transparent 55%)`,
+                    }}
+                    aria-hidden="true"
+                  />
+                  <div className="absolute bottom-0 left-0 right-0 z-10 p-6 md:p-8">
+                    <p className="font-mono text-[11px] tracking-widest uppercase" style={{ color: project.accent }}>
+                      {project.category}
+                    </p>
+                    <p className="mt-2 max-w-2xl font-display text-xl font-semibold text-ink md:text-2xl">
+                      {project.tagline}
+                    </p>
+                  </div>
+                </>
+              ) : (
+                <>
+                  <div className="pointer-events-none absolute inset-0 grid-bg opacity-50" aria-hidden="true" />
+                  <div className="relative z-10 h-full w-full p-6 md:p-10">
+                    <ProjectVisual type={project.visual} accent={project.accent} />
+                  </div>
+                </>
+              )}
             </div>
           </Reveal>
 

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { PROJECT_STATUS } from "@/data/projects";
 import { GlowCard } from "@/components/ui/GlowCard";
@@ -23,15 +24,41 @@ export function ProjectCard({ project }) {
     <Link href={`/projects/${project.slug}`} className="group block h-full" aria-label={`Voir le projet ${project.name}`}>
       <GlowCard glowColor={project.accent} className="h-full">
         <div className="flex h-full flex-col p-5 md:p-6">
-          {/* Visualisation technique */}
-          <div className="relative h-40 overflow-hidden rounded-xl border border-white/[0.06] bg-void/60 p-3">
-            <div className="pointer-events-none absolute inset-0 grid-bg opacity-40" aria-hidden="true" />
-            <div className="relative z-10 h-full w-full transition-transform duration-500 group-hover:scale-[1.04]">
-              <ProjectVisual type={project.visual} accent={project.accent} />
-            </div>
-            <span className="absolute right-3 top-3 font-mono text-[10px] text-muted/60">
+          {/* Visuel du projet */}
+          <div className="relative h-44 overflow-hidden rounded-xl border border-white/[0.06] bg-void/60">
+            {project.image ? (
+              <>
+                <Image
+                  src={project.image}
+                  alt={`Aperçu du projet ${project.name}`}
+                  fill
+                  className="object-cover transition-transform duration-700 group-hover:scale-[1.06]"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                />
+                <div
+                  className="pointer-events-none absolute inset-0"
+                  style={{
+                    background: `linear-gradient(to top, rgba(5,7,13,0.88) 0%, rgba(5,7,13,0.28) 45%, rgba(5,7,13,0.10) 100%), linear-gradient(135deg, ${project.accent}22 0%, transparent 55%)`,
+                  }}
+                  aria-hidden="true"
+                />
+              </>
+            ) : (
+              <>
+                <div className="pointer-events-none absolute inset-0 grid-bg opacity-40" aria-hidden="true" />
+                <div className="relative z-10 h-full w-full p-3 transition-transform duration-500 group-hover:scale-[1.04]">
+                  <ProjectVisual type={project.visual} accent={project.accent} />
+                </div>
+              </>
+            )}
+            <span className="absolute right-3 top-3 z-10 rounded-full bg-black/35 px-2 py-1 font-mono text-[10px] text-ink/80 backdrop-blur-sm">
               {project.index}
             </span>
+            <span
+              className="absolute bottom-3 left-3 z-10 h-1.5 w-10 rounded-full"
+              style={{ backgroundColor: project.accent }}
+              aria-hidden="true"
+            />
           </div>
 
           <div className="mt-5 flex items-center justify-between gap-3">
