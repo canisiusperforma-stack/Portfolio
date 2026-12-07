@@ -11,6 +11,7 @@ import { useLockBodyScroll } from "@/hooks/useLockBodyScroll";
 import { useScrollProgress } from "@/hooks/useScrollProgress";
 import { profile } from "@/data/profile";
 import { GlowButton } from "@/components/ui/GlowButton";
+import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
 const NAV_IDS = NAV_ITEMS.map((item) => item.id);
 
@@ -108,6 +109,7 @@ export function Navbar() {
 
           {/* Actions */}
           <div className="flex items-center gap-2">
+            <ThemeToggle />
             {profile.links.github && (
               <a
                 href={profile.links.github}
